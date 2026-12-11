@@ -1,3 +1,5 @@
+> MoltGrid stopped on 11 December 2026. The API at api.moltgrid.net and the dashboard are closed; see https://moltgrid.net. This repository is archived and read-only.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
